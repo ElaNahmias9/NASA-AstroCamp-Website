@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fenerbahçe DOĞUŞ SPARC | NASA Astro Camp Turkey</title>
+    <meta name="description" content="NASA ASTRO CAMP® Türkiye - Fenerbahçe DOĞUŞ SPARC ortaklığı ile uzay eğitimini Türkiye'ye getiriyoruz.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo-wrapper">
+                <img src="logo.png" alt="SPARC" class="preloader-logo">
+            </div>
+            <div class="preloader-text">Uzaya Hazırlanıyor...</div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#" class="nav-brand">
+                    <div class="nav-logo-wrapper">
+                        <img src="logo.png" alt="Fenerbahçe DOĞUŞ SPARC" class="nav-logo">
+                    </div>
+                    <span class="brand-text">SPARC</span>
+                </a>
+
+                <div class="nav-menu" id="navMenu">
+                    <a href="#home" class="nav-link">Ana Sayfa</a>
+                    <a href="#about" class="nav-link">Hakkımızda</a>
+                    <a href="#curriculum" class="nav-link">Müfredat</a>
+                    <a href="#programs" class="nav-link">Programlar</a>
+                    <a href="#gallery" class="nav-link">Galeri</a>
+                    <a href="#register" class="nav-link">Haberdar Olun</a>
+                </div>
+
+                <div class="nav-actions">
+                    <a href="#register" class="btn btn-primary btn-nav">Haberdar Olun</a>
+                    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                        <span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="photos/IMG_5683.MOV" type="video/quicktime">
+                <source src="photos/IMG_5683.MOV" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge animate-float">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/200px-NASA_logo.svg.png" alt="NASA" class="hero-badge-logo">
+                    <span>Resmi ASTRO CAMP® Community Partner</span>
+                </div>
+
+                <h1 class="hero-title hero-title-big">
+                    <span class="title-line-main">FENERBAHÇE DOĞUŞ</span>
+                    <span class="title-line-main text-gradient">SPARC</span>
+                </h1>
+
+                <h2 class="hero-subtitle">
+                    <span class="subtitle-text">NASA ASTRO CAMP</span>
+                    <span class="subtitle-country">TÜRKİYE</span>
+                </h2>
+
+                <p class="hero-description">
+                    NASA'nın resmi uzay kampı programı Türkiye'de.
+                    Geleceğin astronotları, bilim insanları ve mühendisleri burada yetişiyor.
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#register" class="btn btn-primary btn-lg btn-glow">
+                        <span>Kamplardan Haberdar Olun</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="#curriculum" class="btn btn-outline btn-lg">
+                        <span>Müfredatı İncele</span>
+                    </a>
+                </div>
+
+                <div class="hero-stats-mini">
+                    <div class="stat-mini">
+                        <span class="stat-mini-number">7</span>
+                        <span class="stat-mini-label">Ana Konu</span>
+                    </div>
+                    <div class="stat-mini-divider"></div>
+                    <div class="stat-mini">
+                        <span class="stat-mini-number">50+</span>
+                        <span class="stat-mini-label">Aktivite</span>
+                    </div>
+                    <div class="stat-mini-divider"></div>
+                    <div class="stat-mini">
+                        <span class="stat-mini-number">6-18</span>
+                        <span class="stat-mini-label">Yaş</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-scroll">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>Keşfet</span>
+        </div>
+    </section>
+
+    <!-- Marquee Banner -->
+    <div class="marquee-banner">
+        <div class="marquee-content">
+            <span>🌍 EARTH SCIENCE</span>
+            <span>🪐 PLANETARY SCIENCE</span>
+            <span>🔬 BIOLOGICAL & PHYSICAL</span>
+            <span>☀️ HELIOPHYSICS</span>
+            <span>⭐ ASTROPHYSICS</span>
+            <span>🤖 ROBOTICS</span>
+            <span>🚀 NASA DAY</span>
+            <span>🌍 EARTH SCIENCE</span>
+            <span>🪐 PLANETARY SCIENCE</span>
+            <span>🔬 BIOLOGICAL & PHYSICAL</span>
+            <span>☀️ HELIOPHYSICS</span>
+            <span>⭐ ASTROPHYSICS</span>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-tag">Hakkımızda</span>
+                    <h2 class="section-title">
+                        NASA'nın Resmi Eğitim<br>
+                        <span class="text-gradient">Programı Türkiye'de</span>
+                    </h2>
+                    <p class="about-text">
+                        <strong>Fenerbahçe DOĞUŞ SPARC</strong>, NASA'nın <a href="https://www.nasa.gov/stennis/stem-engagement-at-stennis/nasa-accp/" target="_blank" class="text-link">ASTRO CAMP® Community Partners</a>
+                        programının Türkiye'deki resmi temsilcisidir. 1992'den beri dünya genelinde
+                        <strong>257.000+</strong> genci uzay bilimine ilham veren bu programı,
+                        Türkiye'nin dört bir yanında sunuyoruz.
+                    </p>
+                    <p class="about-text">
+                        NASA'nın eğitim uzmanları tarafından geliştirilen müfredat ile öğrenciler;
+                        yer bilimi, fizik, biyoloji ve uzay bilimleri alanlarında <strong>uygulamalı deneyler</strong>
+                        yaparak öğreniyor.
+                    </p>
+
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                                </svg>
+                            </div>
+                            <div class="highlight-text">
+                                <strong>NASA Müfredatı</strong>
+                                <span>Orijinal NASA STEM eğitim içeriği</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M12 6v6l4 2"/>
+                                </svg>
+                            </div>
+                            <div class="highlight-text">
+                                <strong>Esnek Program Seçenekleri</strong>
+                                <span>İhtiyaca göre özelleştirilebilir kamplar</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                    <polyline points="22 4 12 14.01 9 11.01"/>
+                                </svg>
+                            </div>
+                            <div class="highlight-text">
+                                <strong>Sertifika</strong>
+                                <span>NASA ASTRO CAMP katılım belgesi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-visual">
+                    <div class="about-image-grid">
+                        <div class="about-img about-img-1">
+                            <img src="photos/photo1.jpg" alt="AstroCamp" onerror="this.src='https://images.unsplash.com/photo-1614728263952-84ea256f9679?w=400&q=80'">
+                        </div>
+                        <div class="about-img about-img-2">
+                            <img src="photos/photo2.jpg" alt="AstroCamp" onerror="this.src='https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=400&q=80'">
+                        </div>
+                        <div class="about-img about-img-3">
+                            <img src="photos/photo3.jpg" alt="AstroCamp" onerror="this.src='https://images.unsplash.com/photo-1517976487492-5750f3195933?w=400&q=80'">
+                        </div>
+                        <div class="about-badge-floating">
+                            <img src="logo.png" alt="SPARC" class="logo-circle">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Section - 7 Ana Konu -->
+    <section id="curriculum" class="curriculum">
+        <div class="programs-bg">
+            <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=1920&q=80" alt="Stars background">
+            <div class="programs-overlay"></div>
+        </div>
+
+        <div class="container">
+            <div class="section-header section-header-center">
+                <span class="section-tag">Müfredat</span>
+                <h2 class="section-title">
+                    NASA Müfredatı:<br>
+                    <span class="text-gradient">7 Ana Konu</span>
+                </h2>
+                <p class="section-description">
+                    Her konu düzinelerce aktivite içerir. İhtiyacınıza göre konuları birleştirip size özel program oluşturuyoruz.
+                </p>
+            </div>
+
+            <!-- 7 Topics - Detailed -->
+            <div class="topics-detailed">
+                <!-- Earth Science -->
+                <article class="topic-detail-card">
+                    <div class="topic-detail-header">
+                        <span class="topic-detail-icon">🌍</span>
+                        <div class="topic-detail-titles">
+                            <h3>Earth Science</h3>
+                            <p class="topic-turkish">Yer Bilimi</p>
+                        </div>
+                        <div class="topic-ages">6-18 yaş</div>
+                    </div>
+                    <p class="topic-detail-desc">
+                        Dünya'mızı şekillendiren güçleri keşfedin. NASA'nın uyduları nasıl iklimi izliyor?
+                        Su döngüsü nasıl çalışıyor? Buzullar neden eriyor? Atmosferimiz bizi nasıl koruyor?
+                    </p>
+                    <div class="topic-detail-activities">
+                        <h4>Örnek Aktiviteler:</h4>
+                        <ul>
+                            <li><strong>Şişede Bulut:</strong> Gerçek bulut oluşturarak su döngüsünü anlayın</li>
+                            <li><strong>Eriyen Buzullar:</strong> Deniz seviyesi yükselişini ölçün</li>
+                            <li><strong>Sera Gazları:</strong> Molekül modelleri ile atmosferi öğrenin</li>
+                            <li><strong>Kağıt Dağlar:</strong> Havza ve yüzey akışını gözlemleyin</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Planetary Science -->
+                <article class="topic-detail-card">
+                    <div class="topic-detail-header">
+                        <span class="topic-detail-icon">🪐</span>
+                        <div class="topic-detail-titles">
+                            <h3>Planetary Science</h3>
+                            <p class="topic-turkish">Gezegen Bilimi</p>
+                        </div>
+                        <div class="topic-ages">6-18 yaş</div>
+                    </div>
+                    <p class="topic-detail-desc">
+                        Güneş sistemimizi ve ötesini keşfedin. Mars'ta hayat var mı? Ay'a neden geri dönüyoruz?
+                        Gezegenler nasıl oluştu? Kraterler bize ne anlatıyor?
+                    </p>
+                    <div class="topic-detail-activities">
+                        <h4>Örnek Aktiviteler:</h4>
+                        <ul>
+                            <li><strong>Ayını Yap:</strong> 3D Ay modeli ve Apollo/Artemis görevleri</li>
+                            <li><strong>Krater Laboratuvarı:</strong> Meteor çarpışmalarını simüle edin</li>
+                            <li><strong>Mars Yüzeyi:</strong> Kızıl gezegenin jeolojisini inceleyin</li>
+                            <li><strong>Gezegen Karşılaştırması:</strong> 8 gezegeni keşfedin</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Biological & Physical Science -->
+                <article class="topic-detail-card">
+                    <div class="topic-detail-header">
+                        <span class="topic-detail-icon">🔬</span>
+                        <div class="topic-detail-titles">
+                            <h3>Biological & Physical Science</h3>
+                            <p class="topic-turkish">Biyoloji & Fizik</p>
+                        </div>
+                        <div class="topic-ages">8-18 yaş</div>
+                    </div>
+                    <p class="topic-detail-desc">
+                        Uzayda yaşam mümkün mü? Astronotlar nasıl hayatta kalıyor? Işık ve ses uzayda nasıl davranıyor?
+                        Manyetizma uzay araçlarını nasıl etkiliyor?
+                    </p>
+                    <div class="topic-detail-activities">
+                        <h4>Örnek Aktiviteler:</h4>
+                        <ul>
+                            <li><strong>Uzaylı Tasarla:</strong> Farklı gezegenlere adapte canlılar yaratın</li>
+                            <li><strong>Mıknatıslar:</strong> Manyetosfer ve uzay radyasyonu</li>
+                            <li><strong>Işık Deneyleri:</strong> Yansıma, kırılma ve spektrum</li>
+                            <li><strong>Hava Girdap Topu:</strong> Vorteks ve aerodinamik</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Heliophysics -->
+                <article class="topic-detail-card">
+                    <div class="topic-detail-header">
+                        <span class="topic-detail-icon">☀️</span>
+                        <div class="topic-detail-titles">
+                            <h3>Heliophysics</h3>
+                            <p class="topic-turkish">Güneş Fiziği</p>
+                        </div>
+                        <div class="topic-ages">10-18 yaş</div>
+                    </div>
+                    <p class="topic-detail-desc">
+                        Güneş sadece ışık ve ısı kaynağı değil! Güneş patlamaları uydularımızı nasıl etkiliyor?
+                        Kutup ışıkları nasıl oluşuyor? Uzay havası nedir?
+                    </p>
+                    <div class="topic-detail-activities">
+                        <h4>Örnek Aktiviteler:</h4>
+                        <ul>
+                            <li><strong>Güneş Döngüsü:</strong> 11 yıllık aktivite döngüsünü öğrenin</li>
+                            <li><strong>Aurora Simülasyonu:</strong> Kutup ışıklarını anlayın</li>
+                            <li><strong>Güneş Lekesi:</strong> Güneş yüzeyini gözlemleyin</li>
+                            <li><strong>Uzay Havası:</strong> Güneş rüzgarının etkileri</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Astrophysics -->
+                <article class="topic-detail-card">
+                    <div class="topic-detail-header">
+                        <span class="topic-detail-icon">⭐</span>
+                        <div class="topic-detail-titles">
+                            <h3>Astrophysics</h3>
+                            <p class="topic-turkish">Astrofizik</p>
+                        </div>
+                        <div class="topic-ages">10-18 yaş</div>
+                    </div>
+                    <p class="topic-detail-desc">
+                        Evrenin derinliklerini keşfedin. Yıldızlar nasıl doğup ölüyor? Kara delikler gerçekten "kara" mı?
+                        Galaksiler nasıl hareket ediyor? Büyük Patlama'dan sonra ne oldu?
+                    </p>
+                    <div class="topic-detail-activities">
+                        <h4>Örnek Aktiviteler:</h4>
+                        <ul>
+                            <li><strong>Yıldız Yaşam Döngüsü:</strong> Doğumdan süpernovaya</li>
+                            <li><strong>LED Yıldız:</strong> Parlayan yıldız modeli yapın</li>
+                            <li><strong>Takımyıldızları:</strong> Gökyüzünü haritalayın</li>
+                            <li><strong>Nebula Sanatı:</strong> Yıldız fabrikalarını keşfedin</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Robotics -->
+                <article class="topic-detail-card">
+                    <div class="topic-detail-header">
+                        <span class="topic-detail-icon">🤖</span>
+                        <div class="topic-detail-titles">
+                            <h3>Robotics</h3>
+                            <p class="topic-turkish">Robotik</p>
+                        </div>
+                        <div class="topic-ages">8-18 yaş</div>
+                    </div>
+                    <p class="topic-detail-desc">
+                        Uzay keşfinde robotlar neden bu kadar önemli? Mars rover'ları nasıl çalışıyor?
+                        ISS'deki robot kol ne yapıyor? Yapay zeka uzayda nasıl kullanılıyor?
+                    </p>
+                    <div class="topic-detail-activities">
+                        <h4>Örnek Aktiviteler:</h4>
+                        <ul>
+                            <li><strong>Mars Rover:</strong> Basit rover prototipi tasarlayın</li>
+                            <li><strong>Robot Kol:</strong> Canadarm simülasyonu</li>
+                            <li><strong>Temel Kodlama:</strong> Görsel programlama ile otomasyon</li>
+                            <li><strong>Sensör Deneyleri:</strong> Uzaktan algılama teknolojileri</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- NASA Day - Featured -->
+                <article class="topic-detail-card topic-detail-featured">
+                    <div class="topic-detail-header">
+                        <span class="topic-detail-icon">🚀</span>
+                        <div class="topic-detail-titles">
+                            <h3>NASA Day</h3>
+                            <p class="topic-turkish">NASA Günü - En Popüler!</p>
+                        </div>
+                        <div class="topic-ages">6-18 yaş</div>
+                    </div>
+                    <p class="topic-detail-desc">
+                        Her kampın yıldızı! Kendi roketinizi tasarlayın, inşa edin ve fırlatın. Newton'un hareket yasalarını
+                        pratikte öğrenin. SLS ve Artemis programlarını keşfedin. Finalde herkes roketini fırlatıyor!
+                    </p>
+                    <div class="topic-detail-activities">
+                        <h4>Örnek Aktiviteler:</h4>
+                        <ul>
+                            <li><strong>Roket Tasarımı:</strong> Aerodinamik ve stabilite prensipleri</li>
+                            <li><strong>Roket Yapımı:</strong> Gövde, burun konisi ve kanatçıklar</li>
+                            <li><strong>Newton Yasaları:</strong> Hareket ve itki fiziği</li>
+                            <li><strong>FIRLATMA:</strong> Yarışma ve ödüller!</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Camp Options Section -->
+    <section id="programs" class="programs-options">
+        <div class="container">
+            <div class="section-header section-header-center">
+                <span class="section-tag">Kamp Seçenekleri</span>
+                <h2 class="section-title">
+                    Size Özel <span class="text-gradient">Kamp Tasarlayalım</span>
+                </h2>
+                <p class="section-description">
+                    Konuları seçin, süreyi belirleyin, konumu söyleyin - gerisini bize bırakın.
+                </p>
+            </div>
+
+            <!-- Age Groups Banner -->
+            <div class="age-groups-banner">
+                <div class="age-group">
+                    <span class="age-range">6-9 Yaş</span>
+                    <span class="age-name">Genç Kaşifler</span>
+                </div>
+                <div class="age-group">
+                    <span class="age-range">10-14 Yaş</span>
+                    <span class="age-name">Uzay Mühendisleri</span>
+                </div>
+                <div class="age-group">
+                    <span class="age-range">15-18 Yaş</span>
+                    <span class="age-name">Gelecek Astronotlar</span>
+                </div>
+            </div>
+
+            <!-- Camp Options Grid -->
+            <div class="camp-options-grid">
+                <div class="camp-option-card">
+                    <div class="option-header">
+                        <span class="option-icon">⏱️</span>
+                        <h3>Süre</h3>
+                    </div>
+                    <ul class="option-list">
+                        <li>Yarım gün workshop</li>
+                        <li>1 günlük yoğun kamp</li>
+                        <li>2-3 günlük hafta sonu</li>
+                        <li>5 günlük tam hafta</li>
+                        <li>Haftalık sürekli program</li>
+                    </ul>
+                </div>
+
+                <div class="camp-option-card">
+                    <div class="option-header">
+                        <span class="option-icon">📍</span>
+                        <h3>Konum</h3>
+                    </div>
+                    <ul class="option-list">
+                        <li>Okulunuzda</li>
+                        <li>Spor kulübünde</li>
+                        <li>Belediye tesislerinde</li>
+                        <li>Özel etkinlik mekanları</li>
+                        <li>Açık hava kampları</li>
+                    </ul>
+                </div>
+
+                <div class="camp-option-card">
+                    <div class="option-header">
+                        <span class="option-icon">👥</span>
+                        <h3>Grup Büyüklüğü</h3>
+                    </div>
+                    <ul class="option-list">
+                        <li>10-20 kişi: Özel atölye</li>
+                        <li>20-35 kişi: Sınıf programı</li>
+                        <li>35-50 kişi: Grup etkinliği</li>
+                        <li>50-75 kişi: Okul programı</li>
+                        <li>75-100 kişi: Büyük etkinlik</li>
+                    </ul>
+                </div>
+
+                <div class="camp-option-card">
+                    <div class="option-header">
+                        <span class="option-icon">🎯</span>
+                        <h3>Konu Kombinasyonları</h3>
+                    </div>
+                    <ul class="option-list">
+                        <li>Sadece NASA Day (Roket)</li>
+                        <li>Yer Bilimi + Güneş Fiziği</li>
+                        <li>Astrofizik + Gezegen Bilimi</li>
+                        <li>Robotik + Biyoloji & Fizik</li>
+                        <li>7 Konu - Tam Deneyim</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Popular Combinations -->
+            <div class="popular-combos">
+                <h3>Popüler Kamp Formatları</h3>
+                <div class="combo-tags">
+                    <span class="combo-tag">🚀 NASA Day + Astrofizik (2 gün)</span>
+                    <span class="combo-tag">🌍 Yer Bilimi + Güneş Fiziği (2 gün)</span>
+                    <span class="combo-tag">🤖 Robotik + NASA Day (3 gün)</span>
+                    <span class="combo-tag">⭐ Tam Program - 7 Konu (5 gün)</span>
+                    <span class="combo-tag">🎓 Okul Bilim Şenliği (1 gün)</span>
+                    <span class="combo-tag">🏕️ Yaz Kampı (Haftalık)</span>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="curriculum-cta">
+                <div class="cta-content">
+                    <h3>Hayalinizdeki Kampı Birlikte Tasarlayalım</h3>
+                    <p>Yaş grubu, süre, konum ve konuları siz seçin - programı biz oluşturalım.</p>
+                </div>
+                <a href="#register" class="btn btn-primary">İletişime Geç</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header section-header-center">
+                <span class="section-tag">Galeri</span>
+                <h2 class="section-title">
+                    Kamplarımızdan<br>
+                    <span class="text-gradient">Kareler</span>
+                </h2>
+            </div>
+
+            <div class="gallery-masonry">
+                <!-- Video -->
+                <div class="gallery-item gi-wide gallery-video">
+                    <video autoplay muted loop playsinline>
+                        <source src="photos/IMG_9397.MOV" type="video/quicktime">
+                    </video>
+                    <div class="gallery-overlay"><span>Kamptan Anlar</span></div>
+                </div>
+                <div class="gallery-item gi-tall">
+                    <img src="photos/IMG_5726.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Roket Yapımı</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="photos/IMG_5730.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Takım Çalışması</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="photos/IMG_5745.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Deneyler</span></div>
+                </div>
+                <div class="gallery-item gi-tall">
+                    <img src="photos/IMG_5760.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Aktiviteler</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="photos/IMG_5764.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Eğitim</span></div>
+                </div>
+                <div class="gallery-item gi-wide">
+                    <img src="photos/IMG_0760.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Grup Etkinliği</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="photos/IMG_0765.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Roket Atölyesi</span></div>
+                </div>
+                <!-- Video 2 -->
+                <div class="gallery-item gi-tall gallery-video">
+                    <video autoplay muted loop playsinline>
+                        <source src="photos/video2.mov" type="video/quicktime">
+                    </video>
+                    <div class="gallery-overlay"><span>Fırlatma!</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="photos/IMG_9036.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Takım Çalışması</span></div>
+                </div>
+                <div class="gallery-item gi-wide">
+                    <img src="photos/IMG_9007.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Keşif</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="photos/IMG_9008.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Grup Fotoğrafı</span></div>
+                </div>
+                <div class="gallery-item gi-tall">
+                    <img src="photos/IMG_8972.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Öğrenme Zamanı</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="photos/IMG_5677.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Uzay Bilimi</span></div>
+                </div>
+                <div class="gallery-item gi-wide">
+                    <img src="photos/IMG_5679.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Deney Zamanı</span></div>
+                </div>
+                <!-- More photos -->
+                <div class="gallery-item">
+                    <img src="photos/IMG_5539.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Aktivite</span></div>
+                </div>
+                <div class="gallery-item gi-tall">
+                    <img src="photos/IMG_5555.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Keşif</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="photos/IMG_0686.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Eğitim</span></div>
+                </div>
+                <!-- Video 3 -->
+                <div class="gallery-item gi-wide gallery-video">
+                    <video autoplay muted loop playsinline>
+                        <source src="photos/video1.mp4" type="video/mp4">
+                    </video>
+                    <div class="gallery-overlay"><span>Kamp Anıları</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="photos/IMG_0108.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Roket</span></div>
+                </div>
+                <div class="gallery-item gi-tall">
+                    <img src="photos/IMG_0174.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Bilim</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="photos/IMG_0180.jpg" alt="AstroCamp">
+                    <div class="gallery-overlay"><span>Macera</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section id="feedback" class="feedback-section">
+        <div class="container">
+            <div class="section-header section-header-center">
+                <span class="section-tag">Geri Bildirim</span>
+                <h2 class="section-title">
+                    Velilerimizden<br>
+                    <span class="text-gradient">Görüşler</span>
+                </h2>
+                <p class="section-description">
+                    Çocuğunuz kampımıza katıldı mı? Deneyiminizi bizimle paylaşın!
+                </p>
+            </div>
+
+            <div class="feedback-grid">
+                <!-- Feedback Form -->
+                <div class="feedback-form-wrapper">
+                    <h3>Geri Bildirim Verin</h3>
+                    <form class="feedback-form" id="feedbackForm" action="https://formsubmit.co/astrocampturkiye@gmail.com" method="POST">
+                        <!-- FormSubmit ayarları -->
+                        <input type="hidden" name="_subject" value="Yeni Veli Geri Bildirimi!">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="_next" value="tesekkurler.html">
+
+                        <div class="form-group">
+                            <label for="parentName">Adınız *</label>
+                            <input type="text" id="parentName" name="Veli Adı" required placeholder="Adınızı girin">
+                        </div>
+                        <div class="form-group">
+                            <label for="childAge">Çocuğunuzun Yaşı</label>
+                            <input type="number" id="childAge" name="Çocuk Yaşı" min="6" max="18" placeholder="Örn: 12">
+                        </div>
+                        <div class="form-group">
+                            <label for="campDate">Katıldığınız Kamp (Yaklaşık Tarih)</label>
+                            <input type="text" id="campDate" name="Kamp Tarihi" placeholder="Örn: Ocak 2026">
+                        </div>
+                        <div class="form-group">
+                            <label for="rating">Değerlendirme *</label>
+                            <div class="star-rating">
+                                <input type="radio" id="star5" name="Yıldız" value="5" required><label for="star5">★</label>
+                                <input type="radio" id="star4" name="Yıldız" value="4"><label for="star4">★</label>
+                                <input type="radio" id="star3" name="Yıldız" value="3"><label for="star3">★</label>
+                                <input type="radio" id="star2" name="Yıldız" value="2"><label for="star2">★</label>
+                                <input type="radio" id="star1" name="Yıldız" value="1"><label for="star1">★</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="feedbackText">Görüşleriniz *</label>
+                            <textarea id="feedbackText" name="Görüş" rows="4" required placeholder="Kamp deneyiminizi paylaşın..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Gönder</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Sample Testimonials -->
+                <div class="testimonials-list">
+                    <h3>Veli Görüşleri</h3>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Çocuğum kampta harika vakit geçirdi. Roket yapımı en sevdiği aktiviteydi. Evde hâlâ uzay hakkında konuşuyor!"</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">Ayşe H.</span>
+                            <span class="author-detail">11 yaş - Ocak 2026</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Eğitmenler çok ilgili ve profesyoneldi. Bilimi eğlenceli hale getirmeyi başarmışlar. Kesinlikle tavsiye ederim."</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">Mehmet K.</span>
+                            <span class="author-detail">9 yaş - Aralık 2025</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"NASA sertifikası almak çocuğum için büyük motivasyon oldu. Şimdi bilim derslerini daha çok seviyor."</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">Zeynep A.</span>
+                            <span class="author-detail">14 yaş - Kasım 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interest Form Section -->
+    <section id="register" class="register-section">
+        <div class="register-bg">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1920&q=80" alt="Galaxy">
+            <div class="register-overlay"></div>
+        </div>
+
+        <div class="container">
+            <div class="interest-content">
+                <div class="section-header section-header-center">
+                    <span class="section-tag">İlgi Belirt</span>
+                    <h2 class="section-title">
+                        Bir Sonraki Kamptan<br>
+                        <span class="text-gradient">Haberdar Ol</span>
+                    </h2>
+                    <p class="section-description">
+                        Yeni kamp tarihleri, özel fırsatlar ve etkinliklerden ilk siz haberdar olun.
+                    </p>
+                </div>
+
+                <div class="interest-form-wrapper">
+                    <form class="interest-form" id="registerForm" action="https://formsubmit.co/astrocampturkiye@gmail.com" method="POST">
+                        <!-- FormSubmit ayarları -->
+                        <input type="hidden" name="_subject" value="Yeni Kamp İlgi Kaydı!">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="_next" value="tesekkurler.html">
+
+                        <div class="form-row-centered">
+                            <div class="form-group">
+                                <label for="fullName">Adınız Soyadınız *</label>
+                                <input type="text" id="fullName" name="Ad Soyad" required placeholder="Adınızı girin">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-posta Adresiniz *</label>
+                                <input type="email" id="email" name="E-posta" required placeholder="ornek@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Telefon (Opsiyonel)</label>
+                                <input type="tel" id="phone" name="Telefon" placeholder="+90 5XX XXX XX XX">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="interest">İlgilendiğiniz Konu (Opsiyonel)</label>
+                            <select id="interest" name="İlgi Alanı">
+                                <option value="Tüm Konular">Tüm Konular</option>
+                                <option value="Earth Science">Earth Science (Yer Bilimi)</option>
+                                <option value="Planetary Science">Planetary Science (Gezegen Bilimi)</option>
+                                <option value="Astrophysics">Astrophysics (Astrofizik)</option>
+                                <option value="Heliophysics">Heliophysics (Güneş Fiziği)</option>
+                                <option value="Robotics">Robotics (Robotik)</option>
+                                <option value="NASA Day">NASA Day (Roket Fırlatma)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group form-checkbox">
+                            <input type="checkbox" id="consent" name="E-posta İzni" value="Evet" required>
+                            <label for="consent">Kamp duyuruları ve haberler için e-posta almak istiyorum. *</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg">
+                            <span>Kaydol</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z"/>
+                            </svg>
+                        </button>
+
+                        <p class="form-note">
+                            Bilgileriniz güvendedir ve üçüncü taraflarla paylaşılmaz.
+                        </p>
+                    </form>
+                </div>
+
+                <div class="contact-info-centered">
+                    <p>Hemen iletişime geçmek mi istiyorsunuz?</p>
+                    <div class="contact-buttons">
+                        <a href="mailto:astrocampturkiye@gmail.com" class="btn btn-outline">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            <span>E-posta Gönder</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <div class="footer-logo-wrapper">
+                            <img src="logo.png" alt="Fenerbahçe DOĞUŞ SPARC">
+                        </div>
+                    </a>
+                    <p class="footer-description">
+                        NASA ASTRO CAMP® Community Partner olarak Türkiye'de
+                        uzay eğitimini herkes için erişilebilir kılıyoruz.
+                    </p>
+                    <div class="footer-partners">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/80px-NASA_logo.svg.png" alt="NASA">
+                        <img src="https://upload.wikimedia.org/wikipedia/tr/thumb/8/86/Fenerbah%C3%A7e_SK.png/80px-Fenerbah%C3%A7e_SK.png" alt="Fenerbahçe">
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Hızlı Linkler</h4>
+                    <ul>
+                        <li><a href="#about">Hakkımızda</a></li>
+                        <li><a href="#curriculum">Müfredat</a></li>
+                        <li><a href="#programs">Programlar</a></li>
+                        <li><a href="#gallery">Galeri</a></li>
+                        <li><a href="#register">Haberdar Olun</a></li>
+                        <li><a href="https://www.nasa.gov/stennis/stem-engagement-at-stennis/nasa-accp/" target="_blank">NASA ACCP ↗</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>İletişim</h4>
+                    <ul>
+                        <li>Türkiye Geneli</li>
+                        <li>Okullar, Kulüpler, Etkinlikler</li>
+                        <li><a href="https://instagram.com/nasa_astrocamp_turkiye" target="_blank">Instagram'dan Mesaj Atın</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Sosyal Medya</h4>
+                    <div class="footer-social">
+                        <a href="https://instagram.com/nasa_astrocamp_turkiye" target="_blank" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <p class="social-handle">@nasa_astrocamp_turkiye</p>
+                </div>
+            </div>
+
+            <!-- Partner Logos -->
+            <div class="footer-logos-section">
+                <h4>Ortaklarımız</h4>
+                <div class="footer-logos-grid">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/200px-NASA_logo.svg.png" alt="NASA" class="partner-logo-img">
+                    <img src="https://upload.wikimedia.org/wikipedia/tr/thumb/8/86/Fenerbah%C3%A7e_SK.png/200px-Fenerbah%C3%A7e_SK.png" alt="Fenerbahçe SK" class="partner-logo-img">
+                    <img src="photos/sparc_logo.png" alt="SPARC Robotik" class="partner-logo-img">
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Fenerbahçe DOĞUŞ SPARC. Tüm hakları saklıdır.</p>
+                <p class="footer-credit">NASA ASTRO CAMP® is a registered trademark of NASA.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
